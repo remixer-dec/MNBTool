@@ -86,6 +86,29 @@
 <h1>Changelog</h1>
 <!-- Each release body is one changelog.vX_Y variable; translate the whole block. -->
 
+<section class="release" id="v4.4">
+<h2>4.4 <time datetime="2026-12-06">December 6, 2026</time></h2>
+  <ul>
+    <li>Fixed shader compatibility and possible shadow issues on some Mali devices; fixed crashes on Android 7–8.</li>
+    <li>Fixed a game crash when loading sounds extracted with a broken date.</li>
+    <li>Fixed LAN discovery on 64-bit builds. Fixed multiplayer support for multiple master servers and added support for the official server.</li>
+    <li>Fixed a memory leak during silhouette buildup and reduced excessive memory reservations in the 32-bit version.</li>
+    <li>Fixed incorrect resolution after waking the phone and rotating the screen, audio volume not saving after restart, server-list scrolling, and RTL issues when the preferred system language is not RTL.</li>
+    <li>Perisno: fixed the trading UI; an optional launcher patch switches to the normal trading UI. Fixed a crash in the armor crafting menu.</li>
+    <li>Improved autosave speed by up to 20× for large modules. Improved map navigation on heavy mods and when starting a new game, general performance outside battles with a fresh retranslation, and launcher responsiveness.</li>
+    <li>Autosaves now use a free autosave slot instead of overwriting manual saves. They run at most once every 2 minutes (configurable) to reduce storage writes, and only changed data is written. Compressed saves are now supported (off by default): a save in a .zip folder, taking up to 50× less space.</li>
+    <li>Touch configuration is now saved per module in touch.csv. More gamepad UX improvements based on feedback.</li>
+    <li>Experimental NPU (DSP) offloading for Snapdragon devices, disabled by default. It can move a few CPU tasks in large battles to the NPU and give +2 FPS; it mostly remains unused and is device-specific.</li>
+    <li>New alternative audio backend powered by miniaudio: improved 3D spatial audio and indoor resonance, helmet acoustics, surface-aware footsteps on snow, rain, sand, grass, wood, and stone, and faster parallel audio loading.</li>
+    <li>New VR support for older Android headsets, with experimental, untested compatibility for Oculus Quest and Steam Frame. Mount & Blade: Warband is now playable in VR! Needs more testing.</li>
+    <li>New HD skyboxes without HDR and an option to disable audio localization.</li>
+    <li>New Small Keyboard: one button opens a tiny in-game keyboard, even in scenes without button mapping. Off by default.</li>
+    <li>Added basic compatibility for In the Name of Jerusalem, along with a few translations.</li>
+    <li>Extra features for In the Name of Jerusalem. Siege works: catapults, trebuchets and ballistas are touch-controllable. They require engineers in single-player but not in Quick Battle, which also adds siege works to maps that didn't have them. They damage gates and NPCs, and walls only in campaign mode. Ship battles: ship controls and collision fixes. Many patches for this module (it is well made, but it is heavy, so expect more bugs in it).</li>
+    <li>Support for module PostFX shaders in targeted modules (off by default).</li>
+  </ul>
+</section>
+
 <section class="release" id="v4.3">
 <h2>4.3 <time datetime="2026-11-20">November 20, 2026</time></h2>
   <ul>

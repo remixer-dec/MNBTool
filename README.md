@@ -5,7 +5,8 @@ configurable controls, a mobile patch and translations. Requires your own full c
 of the game. This project is not affiliated with TaleWorlds Entertainment.
 
 - [ModFramework SDK and API guide](modframework/README.md), including a working
-  [frame-rate demo](modframework/demo-mod/)
+  [frame-rate demo](modframework/demo-mod/) and the
+  [preshipped hook address list](modframework/PRESHIPPED_HOOKS.txt)
 - Example mods: [Fire Damage](mods/fire-damage/README.md) and
   [Water Physics & Drowning](mods/water/README.md)
 

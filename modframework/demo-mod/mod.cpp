@@ -1,4 +1,4 @@
-// Frame Rate Log: a small example of how a native mod is written.
+// Frame Rate Log: a small example of how an engine mod is written.
 //
 // - One source file, compiled freestanding: the only headers are the ones
 //   mod_api.h brings (<stddef.h>, <stdint.h>). The few C functions the launcher

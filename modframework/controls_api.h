@@ -21,6 +21,12 @@
 //   (the BACK and FORWARD keys Android also sends for the last two are dropped);
 //   mouse:wheel_up / mouse:wheel_down (a short press per notch); mouse:move
 //   (pixels moved since the last frame, x right, y up; captured or not).
+//   "long:<input>" is a long press of the input: while an action bound to
+//   it is available, a press of the input is held back. Held 500 ms, the
+//   long action gets (1, 0) until the release; released sooner, the input
+//   gets a two-frame press after all (its own bindings, or for key:<n> the
+//   game's key slot n), so a tap still does what it did ("long:key:99" on
+//   the kick button's X: tap kicks, hold recenters VR).
 // * An action is a named thing to do, available only while its condition
 //   holds. Its targets are space-separated:
 //     key:<slot>             hold the game's key slot (an Android keycode)
@@ -35,6 +41,11 @@
 //     stick:left:<x>:<y>     push that stick by (x, y) scaled by the value
 //     look                   turn the battle camera by (x, y) pixels (y up),
 //                            as a PC mouse does; also steers attack direction
+//     command-line           open the game's command textbox on a new press
+//   Only actions that give orders (a control:22..40, 50 or 51 target, or a
+//   pad.* action) drive the battle's orders input: another action's key: or
+//   hold: slot that is also one of those controls' keys or the D-pad reaches
+//   module scripts only (with Touch Controls on), so it cannot open orders.
 //   Targets split by "then" are steps: a press of the action holds each step
 //   for two frames and lets go for two, in turn, even if released meanwhile
 //   ("control:29 then control:23 then control:25" orders everyone to charge).

@@ -1,6 +1,6 @@
 ---
 name: mount-and-blade-warband-engine-mod-maker
-description: Create or update native Mount & Blade Warband engine mods for M&BTool with the public ModFramework SDK. Use for mod manifests, game function or import hooks, and symbol or assembly lookups in the original ARMv7 game library.
+description: Create or update Mount & Blade Warband engine mods for M&BTool with the public ModFramework SDK. Use for mod manifests, game function or import hooks, and symbol or assembly lookups in the original ARMv7 game library.
 ---
 
 # Mount & Blade Warband Engine Mod Maker for M&BTool
@@ -93,5 +93,5 @@ for that segment.
 - Keep game addresses in `uint32_t` and use typed field reads for game memory.
   Pointer slots stay four bytes on both targets. Use `uintptr_t` for native
   addresses and count/index accessors for game pointer collections.
-- Build native packages with [build-mod.sh](../../build-mod.sh) using the ABI the
+- Build engine mod packages with [build-mod.sh](../../build-mod.sh) using the ABI the
   user needs. Use `ANDROID_ABI=both` when the package targets both launchers.

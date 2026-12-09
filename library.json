@@ -23,7 +23,7 @@
     "about": "2026"
   },
   "launcher": {
-    "version": "4.3",
+    "version": "4.4",
     "url": "https://t.me/rdreleases"
   },
   "builtIns": [],
@@ -112,8 +112,8 @@
       "module": "Native|Calradia",
       "ai": true,
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-he-1.2.zip",
-      "sha256": "0db6d4659aeaff00a0eea549e1945b9546f8222e9266e129d39a6fb7e7e3536c",
-      "size": 898980
+      "sha256": "75d46ee9d551fe37a3b43591041d998a31be094fc7a87f45c8d7f5f72fd840a1",
+      "size": 898965
     },
     {
       "id": "native-ar",
@@ -123,8 +123,8 @@
       "module": "Native|Calradia",
       "ai": true,
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-ar-1.2.zip",
-      "sha256": "2b21f3fde15abb0a17bb6ccde49626e1361dbddec0c3497013644a24a671d0b4",
-      "size": 920023
+      "sha256": "828dc915f1cb86f85909df850f42dcf2ff5fbbbe16e6c52126a7d29bd7054777",
+      "size": 920004
     },
     {
       "id": "native-fa",
@@ -134,8 +134,8 @@
       "module": "Native|Calradia",
       "ai": true,
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-fa-1.3.zip",
-      "sha256": "7b5408b546039cf2c7005058bf7095fc7f45e41c6d95daf15de2ecb406960e5e",
-      "size": 920011
+      "sha256": "654bdc50dfc6097e50acbc875a993d1f7926d621f3259c1d7f9e818c124f5263",
+      "size": 919996
     },
     {
       "id": "native-ur",
@@ -145,8 +145,8 @@
       "module": "Native|Calradia",
       "ai": true,
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-ur-1.3.zip",
-      "sha256": "2f86fd2dbcfef74e10b78bef9fea181dec847d78d7f22d0dce478e43821fdc16",
-      "size": 927939
+      "sha256": "344d73ddc42657e31e5c166033f8431d678081119d384c89183d9ebc60ca0d1a",
+      "size": 927922
     },
     {
       "id": "native-th",
@@ -242,9 +242,145 @@
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/pw-ar-1.0.zip",
       "sha256": "d854b392de1b873213553ef8ac631d8150d3a8c8df3d45050e89e5e597f8874f",
       "size": 42645
+    },
+    {
+      "id": "itnoj-ar",
+      "name": "العربية",
+      "language": "ar",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "Arabic module text for v1.63. Install the Arabic game translation for the base game text and font.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-ar-1.0.zip",
+      "sha256": "bcc4045432f906df1b3138242e699e5f5a47c7dd561a8cc090356b7103571702",
+      "size": 485053
+    },
+    {
+      "id": "itnoj-de",
+      "name": "Deutsch",
+      "language": "de",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "German module text for v1.63.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-de-1.0.zip",
+      "sha256": "9d9389f8b618ee0772484141b8093ce76247943a565bfe9efec900d2a363f3ba",
+      "size": 480306
+    },
+    {
+      "id": "itnoj-en",
+      "name": "English",
+      "language": "en",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "The mod's original v1.63 English text, corrected by AI.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-en-1.0.zip",
+      "sha256": "25fdae1f58823f75584b27615bc9d887147c0ba45f4df8d5bae5008498ee2711",
+      "size": 441317
+    },
+    {
+      "id": "itnoj-es",
+      "name": "Español",
+      "language": "es",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "Spanish module text for v1.63.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-es-1.0.zip",
+      "sha256": "48ee81711f56458ffbf7b09d466436ee2a4e1c19c006a7556e465aff034e71d3",
+      "size": 466376
+    },
+    {
+      "id": "itnoj-fa",
+      "name": "فارسی",
+      "language": "fa",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "Persian module text for v1.63. Install the Persian game translation for the base game text and font.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-fa-1.0.zip",
+      "sha256": "ddc4eaceb53e5db30d1e338969d4bf1afa3bc374e180b3d74afab986c2693f02",
+      "size": 493098
+    },
+    {
+      "id": "itnoj-id",
+      "name": "Bahasa Indonesia",
+      "language": "id",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "Indonesian module text for v1.63.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-id-1.0.zip",
+      "sha256": "d2d50abc6cf2d07ff218b5a76865301bf395ab5daace095e55a8ac279fb9de31",
+      "size": 433074
+    },
+    {
+      "id": "itnoj-pt",
+      "name": "Português (Brasil)",
+      "language": "pt",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "Brazilian Portuguese module text for v1.63.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-pt-1.0.zip",
+      "sha256": "a4ccb22391b13655bd4eb5c4ac2a8f9295758c69b22ef876d5c3d6903ce4bb13",
+      "size": 451439
+    },
+    {
+      "id": "itnoj-ru",
+      "name": "Русский",
+      "language": "ru",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "The Russian text shipped with v1.63, reviewed and completed with AI assistance.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-ru-1.0.zip",
+      "sha256": "91e4f842427f3c8210bc77de28c22cf081f8ab38384af31508ebd6446d3b783d",
+      "size": 559151
+    },
+    {
+      "id": "itnoj-tr",
+      "name": "Türkçe",
+      "language": "tr",
+      "version": "1.0",
+      "module": "In the Name of Jerusalem|In_the_Name_of_Jerusalem|Jerusalim",
+      "ai": true,
+      "summary": "Turkish module text for v1.63.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/itnoj-tr-1.0.zip",
+      "sha256": "bff43214315d423a455a3f80f78e1427cbba1229a65920c133f0ee4fc349e908",
+      "size": 451216
+    },
+    {
+      "id": "perisno-ru",
+      "name": "Русский",
+      "language": "ru",
+      "version": "1.0",
+      "module": "Perisno|Perisno.0",
+      "ai": true,
+      "summary": "Russian translation by Псина Кальрадии, reviewed and completed with AI assistance against Perisno.0; based on the Perisno v1.5.5 Russian pack.",
+      "localizations": {
+        "ru": {
+          "summary": "Русский перевод: Псина Кальрадии. Проверен и дополнен с помощью ИИ по актуальному Perisno.0; в основе — русский перевод Perisno v1.5.5."
+        }
+      },
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/perisno-ru-1.0.zip",
+      "sha256": "650a34df6bb857f96f1cebd11e4a3f6b2378b080a61cc03049e8a07ee10becb5",
+      "size": 845958
     }
   ],
   "mods": [
+    {
+      "id": "mbtool.elemental-magic",
+      "minLauncherVersion": "4.3",
+      "name": "Elemental Magic",
+      "category": "Gameplay",
+      "version": "1.0.0",
+      "summary": "Four single-player battle spells: push enemies back with a wave, ignite a target, shake the ground or arc lightning between foes.",
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/mnbtool.elemental-magic-1.0.0.zip",
+      "sha256": "625c0460a120e500204c6ebe717f724e824fd8dc030185c45d788361c22aec58",
+      "size": 9200
+    },
     {
       "id": "mbtool.fire-damage",
       "verified": true,
@@ -495,6 +631,22 @@
       "languages": [
         "en"
       ]
+    },
+    {
+      "id": "In_the_Name_of_Jerusalem",
+      "name": "In the Name of Jerusalem",
+      "author": "Century Storm (Team Century), HoloNesan",
+      "summary": "Historical total conversion set in the Holy Land on the eve of the Third Crusade.",
+      "description": "Released in 2019 on ModDB and Steam Workshop, In the Name of Jerusalem (ITNOJ) brings the 12th-century Crusades to Mount & Blade: Warband, drawing inspiration from Kingdom of Heaven. The campaign opens in 1187 after Baldwin V's death. Guy de Lusignan takes the throne of Jerusalem as Saladin rallies the Ayyubids to retake the Holy Land. Playable powers include Jerusalem and Tripoli, the Ayyubid Sultanate, Antioch, Armenia, the Sultanate of Rum, and Cyprus. The v1.2 expansion extends the map into Anatolia, the Aegean, and the Black Sea, adds the Eastern Roman Empire and Orthodox faith mechanics, and brings Richard the Lionheart into the campaign as Guy's successor in the Third Crusade phase.\n\nFight on handcrafted battlefields and board enemy ships at sea. Layered castle defenses give attackers several routes through walls and courtyards, with rams, towers, ladders, ballistae, and amphibious assaults. Heavy cavalry forms wedges, horse archers skirmish, and heavy equipment drains stamina. Sandstorms slow armies and sap morale, while battlefield scavenging takes time and rewards looting skill.\n\nTake vows to join a Christian knightly order or train Ghulam warriors through commanders in a Muslim emir's service. Rise through the nobility to duke, claim fiefs, and appoint your own vassals. Build village outposts, hire local aides, and send quartermasters to resupply troops. You can also enlist as a common soldier through Freelancer or take on hunting contracts in Egypt.\n\nWatch the trailer at https://www.youtube.com/watch?v=Gr3SuG7ccuY",
+      "support": "partial",
+      "notes": "Install the v1.631 bug-fix patch over your existing In the name of Jerusalem v1.63 folder. https://www.moddb.com/mods/in-the-name-of-jerusalem/downloads/v1631-patch-available\n\nThe mod uses a Chinese font by default. If text displays incorrectly, enable Disable module fonts or choose a different font under Patches → Localization.",
+      "languages": [
+        "en",
+        "cns",
+        "ru"
+      ],
+      "url": "https://www.moddb.com/mods/in-the-name-of-jerusalem/downloads/in-the-name-of-jerusalem-sub-mod-v163",
+      "version": "1.63"
     },
     {
       "id": "Perisno",

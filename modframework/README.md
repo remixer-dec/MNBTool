@@ -3,7 +3,7 @@
 Native mod SDK for the Mount & Blade: Warband launcher. One source package can
 build for both the original ARMv7 launcher and the translated ARM64 launcher.
 Copy this entire directory: it contains the headers, build script and compiler
-producer. No ModFramework source checkout or PORT_ENGINE installation is needed.
+producer.
 
 | File | What it is |
 | --- | --- |
@@ -12,8 +12,9 @@ producer. No ModFramework source checkout or PORT_ENGINE installation is needed.
 | `engine_recompile_api.h` | Optional services exported by the built-in Engine Recompile mod. |
 | `build-mod.sh` | Builds ARMv7, ARM64, or both, generates game-hook bindings, and checks each object against the loader rules. Includes source by default. |
 | `mod_compat.hpp` | Public typed helpers used by compiler-generated game-hook bindings. |
-| `generate-bindings.py`, `_compiler/` | Standalone compiler producer, shared with PORT_ENGINE; requires standard Python 3.9+. |
+| `generate-bindings.py`, `_compiler/` | Standalone compiler producer, shared with [ARMPORT](https://github.com/remixer-dec/ARMPORT); requires standard Python 3.9+. |
 | `demo-mod/` | A small working mod (frame-rate log) that shows the expected style, templates included. |
+| `PRESHIPPED_HOOKS.txt` | Every game address and import the preshipped built-in and bundled mods register, generated from their declarations. |
 
 ## Quick start
 
@@ -238,7 +239,7 @@ the demo's `clock_gettime`).
 
 The demo's manifest is a complete minimal example. It uses `schemaVersion: 1`
 and declares `id`, `name`, `version`, and `modAbi: 1`.
-Use `schemaVersion: 2` and a numeric `minLauncherVersion` string such as `"4.3"`
+Use `schemaVersion: 2` and a numeric `minLauncherVersion` string such as `"4.4"`
 when a package needs a newer launcher. Older launchers reject that package
 before replacing an installed copy.
 
@@ -451,7 +452,7 @@ to install each hook or patch. The framework then:
 Declare every hook or patch your mod may install and submit its request from
 `mod_start` when your mod needs it. There are three kinds:
 
-| You want to | Function | Request struct | Declaration `mechanism` |
+| Purpose | API function | Request type | Declaration mechanism |
 | --- | --- | --- | --- |
 | Intercept a call the game makes to a system library, e.g. `eglSwapBuffers` | `hook_import` | `mf_import_hook_v1` | `BYTEHOOK_IMPORT` |
 | Wrap or replace one of the game's own functions | `hook_function` | `mf_function_hook_v1` | `SHADOWHOOK_UNIQUE` |
@@ -539,6 +540,10 @@ invalidation. Use the same explicit state contract for other GL hooks.
   shares in `"exports": ["name"]`. You declare `"imports": [{ "mod": "<id>", "symbols":
   ["name"] }]` and get the address with `resolve_mod_symbol`. Providers start before
   their users.
+- **See what the preshipped mods already touch.** [`PRESHIPPED_HOOKS.txt`](PRESHIPPED_HOOKS.txt)
+  lists every function address, byte patch and import the built-in and bundled mods
+  register. Check it before making a conflicting claim; the launcher rejects two
+  mods that claim the same hook unless one resolves the conflict.
 - **Replace conflicting hooks from another mod.** Use `"resolvedConflicts": ["other.id"]`
   only when your mod provides the conflicting hooks' behavior. If both mods are active,
   the launcher disables only the other mod's conflicting declarations. The conflict must
@@ -731,7 +736,7 @@ describe this mod and launch. Pass the context back unchanged to every call.
   dolby-vision`, space-separated; empty for SDR).
 
 **Storage.**
-- `MF_STORAGE_MOD` opens files in the mod's private folder. `MF_STORAGE_GAME` opens
+- Pass `MF_STORAGE_MOD` to open files in the mod's private folder. Pass `MF_STORAGE_GAME` to open
   files beneath the player's chosen game folder (`/sdcard/mnb` or the app-data
   game folder), including game resources in `main/`, `patch/`, module directories,
   and downloaded multiplayer maps in `SceneObj/`. Use game scope for these files,
@@ -740,6 +745,26 @@ describe this mod and launch. Pass the context back unchanged to every call.
 - Paths are relative. `.`, `..`, absolute paths and symlinks are refused.
 - `flags`: `O_RDONLY` 0, `O_WRONLY` 1 or `O_RDWR` 2, combined with `O_CREAT` 0x40,
   `O_TRUNC` 0x200, `O_APPEND` 0x400. New files are created `0600`.
+- Include `<fcntl.h>` for the `O_*` flags. Check that `storage_open` returns a nonnegative
+  descriptor, then pass it and the same `ctx` to read/write/seek. Read and write may
+  transfer fewer bytes than requested; check the returned count and continue if needed.
+  Close every successfully opened descriptor with `storage_close`.
+
+For example, save this mod's progress in its private folder:
+
+```cpp
+#include <fcntl.h>
+
+int fd = api->storage_open(context, MF_STORAGE_MOD, "progress.dat",
+                           O_WRONLY | O_CREAT | O_TRUNC);
+if (fd >= 0) {
+    intptr_t written = api->storage_write(context, fd, data, data_size);
+    api->storage_close(context, fd);
+    if (written < 0 || static_cast<size_t>(written) != data_size) {
+        // Handle the failed or incomplete save.
+    }
+}
+```
 
 
 For dual-architecture source, automatic ARM64 translation defines
