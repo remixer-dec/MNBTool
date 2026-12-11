@@ -121,6 +121,15 @@ Keep `void**` and other native pointer arrays out of game memory reads and the
 interfaces that expose game collections. Hook requests' `previous` and `original`
 output slots still use the types declared in `mod_api.h`.
 
+Never narrow a native pointer to 32 bits (`static_cast<uint32_t>(reinterpret_cast<uintptr_t>(p))`).
+On ARMv7 it happens to equal the game address; on ARM64 it is neither the pointer nor the game
+address, and reading it back as a game address faults. Keep the pointer as a pointer for
+comparisons and lists. To write an object into a game slot, store the `uint32_t` game address
+you read it from; for a pointer you only received (a hook argument, say), use
+`get_game_services(context)->encode_pointer` on ARM64 (the services are null on ARMv7, where
+the pointer's value is its address). Check every index into a game table against the table's
+count before reading a record: module data can hold ids past its end.
+
 On ARM64 the game's memory is not at its game addresses, so the build routes every
 conversion of a 32-bit integer (`uint32_t`, `int32_t`, `unsigned`, `int`, also through a
 widening cast) to a pointer through the framework (`mf_game_pointer_v1`, generated calls).

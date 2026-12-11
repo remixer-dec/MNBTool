@@ -92,6 +92,8 @@ for that segment.
   hook. The README's **Automatic game hooks** example covers game function hooks.
 - Keep game addresses in `uint32_t` and use typed field reads for game memory.
   Pointer slots stay four bytes on both targets. Use `uintptr_t` for native
-  addresses and count/index accessors for game pointer collections.
+  addresses and count/index accessors for game pointer collections. Never narrow a
+  native pointer to `uint32_t`: keep the pointer, or store the game address you read it
+  from. Check game-table indexes against the table's count.
 - Build engine mod packages with [build-mod.sh](../../build-mod.sh) using the ABI the
   user needs. Use `ANDROID_ABI=both` when the package targets both launchers.
