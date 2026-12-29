@@ -42,8 +42,8 @@
         }
       },
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-it-1.0.zip",
-      "sha256": "57621202705ccc0f36bd16751e500eacc4eaa890c4c76433601b92f0544fcf06",
-      "size": 351127
+      "sha256": "6900e7fb1ce347f39ed02b0a42c46c7be25226f7dc9f9239e73861c22ffdb50b",
+      "size": 351120
     },
     {
       "id": "native-pt",
@@ -58,8 +58,8 @@
         }
       },
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-pt-1.0.zip",
-      "sha256": "8f574793a073cfc946cbc714d642653f5ab074582586322ac8c2f90678a6403e",
-      "size": 338394
+      "sha256": "b13590aa263ae47a5aa816e5395aead154b16964f24bb04d360403bf21936901",
+      "size": 338396
     },
     {
       "id": "native-ko",
@@ -112,8 +112,8 @@
       "module": "Native|Calradia",
       "ai": true,
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-he-1.2.zip",
-      "sha256": "75d46ee9d551fe37a3b43591041d998a31be094fc7a87f45c8d7f5f72fd840a1",
-      "size": 898965
+      "sha256": "0db6d4659aeaff00a0eea549e1945b9546f8222e9266e129d39a6fb7e7e3536c",
+      "size": 898980
     },
     {
       "id": "native-ar",
@@ -123,8 +123,8 @@
       "module": "Native|Calradia",
       "ai": true,
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-ar-1.2.zip",
-      "sha256": "828dc915f1cb86f85909df850f42dcf2ff5fbbbe16e6c52126a7d29bd7054777",
-      "size": 920004
+      "sha256": "2b21f3fde15abb0a17bb6ccde49626e1361dbddec0c3497013644a24a671d0b4",
+      "size": 920023
     },
     {
       "id": "native-fa",
@@ -134,8 +134,8 @@
       "module": "Native|Calradia",
       "ai": true,
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-fa-1.3.zip",
-      "sha256": "654bdc50dfc6097e50acbc875a993d1f7926d621f3259c1d7f9e818c124f5263",
-      "size": 919996
+      "sha256": "7b5408b546039cf2c7005058bf7095fc7f45e41c6d95daf15de2ecb406960e5e",
+      "size": 920011
     },
     {
       "id": "native-ur",
@@ -145,8 +145,8 @@
       "module": "Native|Calradia",
       "ai": true,
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/native-ur-1.3.zip",
-      "sha256": "344d73ddc42657e31e5c166033f8431d678081119d384c89183d9ebc60ca0d1a",
-      "size": 927922
+      "sha256": "2f86fd2dbcfef74e10b78bef9fea181dec847d78d7f22d0dce478e43821fdc16",
+      "size": 927939
     },
     {
       "id": "native-th",
