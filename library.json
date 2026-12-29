@@ -23,7 +23,7 @@
     "about": "2026"
   },
   "launcher": {
-    "version": "4.4",
+    "version": "4.5",
     "url": "https://t.me/rdreleases"
   },
   "builtIns": [],
@@ -367,6 +367,54 @@
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/perisno-ru-1.0.zip",
       "sha256": "650a34df6bb857f96f1cebd11e4a3f6b2378b080a61cc03049e8a07ee10becb5",
       "size": 845958
+    },
+    {
+      "id": "diplomacy-es",
+      "name": "Español",
+      "language": "es",
+      "version": "1.0",
+      "module": "Diplomacy_4.litdum|Diplomacy 4.litdum",
+      "summary": "By Gonray. Updated to Diplomacy 4.litdum 1.7; gaps filled and checked by AI.",
+      "localizations": {
+        "ru": {
+          "summary": "Автор: Gonray. Обновлён до Diplomacy 4.litdum 1.7; пропуски дополнены и проверены ИИ."
+        }
+      },
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/diplomacy-es-1.0.zip",
+      "sha256": "52d2a41edb7c289a97cdc3171d3f1610078b2aab49ee3025bed424538a374796",
+      "size": 409457
+    },
+    {
+      "id": "diplomacy-ru",
+      "name": "Русский",
+      "language": "ru",
+      "version": "1.0",
+      "module": "Diplomacy_4.litdum|Diplomacy 4.litdum",
+      "summary": "By KAZAH. Updated to Diplomacy 4.litdum 1.7; gaps filled and checked by AI.",
+      "localizations": {
+        "ru": {
+          "summary": "Автор: KAZAH. Обновлён до Diplomacy 4.litdum 1.7; пропуски дополнены и проверены ИИ."
+        }
+      },
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/diplomacy-ru-1.0.zip",
+      "sha256": "9d0cfad552f45909040994886b60110d60527a30da315efc2bd963ac00723b46",
+      "size": 477670
+    },
+    {
+      "id": "diplomacy-cns",
+      "name": "简体中文",
+      "language": "cns",
+      "version": "1.0",
+      "module": "Diplomacy_4.litdum|Diplomacy 4.litdum",
+      "summary": "By 大闽国相 (bbs.mountblade.com.cn). Updated to Diplomacy 4.litdum 1.7; gaps filled and checked by AI.",
+      "localizations": {
+        "ru": {
+          "summary": "Автор: 大闽国相 (bbs.mountblade.com.cn). Обновлён до Diplomacy 4.litdum 1.7; пропуски дополнены и проверены ИИ."
+        }
+      },
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/diplomacy-cns-1.0.zip",
+      "sha256": "022b1ff99c0d7c5723efbf1fe3ad82c1e2240cb66af9aca348ab4eff42cf1ccc",
+      "size": 439382
     }
   ],
   "mods": [
@@ -635,6 +683,26 @@
         }
       },
       "version": "2.6 Beta"
+    },
+    {
+      "id": "Diplomacy 4.litdum",
+      "name": "Diplomacy 4.litdum",
+      "author": "litdum",
+      "summary": "Native's world with deeper diplomacy and kingdom management.",
+      "description": "Diplomacy 4.litdum is litdum's extended version of the Diplomacy mod. It keeps Calradia and adds more to do in the campaign: a chancellor, constable and chamberlain to run your affairs, more ways to deal with other realms, and many further changes to kingdom management, troops and battles.",
+      "support": "partial",
+      "languages": [
+        "en",
+        "ru",
+        "tr"
+      ],
+      "url": "https://www.moddb.com/mods/diplomacy-4litdum/downloads/diplomacy-4litdum-v17",
+      "localizations": {
+        "ru": {
+          "summary": "Мир Native с расширенной дипломатией и управлением королевством."
+        }
+      },
+      "version": "1.7"
     }
   ],
   "servers": [
