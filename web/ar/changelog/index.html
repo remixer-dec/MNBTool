@@ -60,6 +60,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&display=swap"></noscript>
 <link rel="stylesheet" href="../../en/assets/site.css">
+<script src="../../en/assets/snow.js" defer></script>
 </head>
 <body>
 <header>
@@ -85,6 +86,25 @@
 <main>
 <h1>سجل التغييرات</h1>
 <!-- Each release body is one changelog.vX_Y variable; translate the whole block. -->
+
+<section class="release" id="v4.6">
+<h2>4.6 <time datetime="2026-12-31">31 ديسمبر 2026</time></h2>
+  <ul>
+    <li>إصلاح: الحفظ التلقائي كان لا يزال بطيئًا على arm64</li>
+    <li>إصلاح: إلغاء أمر قد يترك قائمة الأوامر مفتوحة</li>
+    <li>إصلاح: أسماء خاطئة للأوامر المخصصة، وتحسين التعامل مع الأوامر في Diplomacy</li>
+    <li>إصلاح: بعض السلالم لم تعمل على الهاتف</li>
+    <li>إصلاح: مفاتيح التنقل بين الأوامر لم تستجب عند إعادة تعيين الأزرار نفسها لمهمة أخرى</li>
+    <li>إصلاح: خرائط اللعب الجماعي في المعارك المخصصة: أصبح الشخصيات غير اللاعبة تعرف ما عليها فعله</li>
+    <li>إصلاح: كاميرا المشاهد في وضع الحملة</li>
+    <li>إصلاح: تقطع الصوت على الأجهزة منخفضة الإمكانات</li>
+    <li>إصلاح: 3 تصحيحات لم تُطبَّق في الإصدارات السابقة بعد إعادة الترجمة</li>
+    <li>النزول من الحصان بيد التحكم يعمل الآن كما على الشاشة اللمسية</li>
+    <li>خيار لتكبير حجم المعركة في خرائط المعارك المخصصة كجزء من المود، مع التفاعل مع الأبواب</li>
+    <li>نماذج ثلاثية الأبعاد والصوت بالبث: يمكن تشغيل اللعبة بأقل من 512 ميغابايت من الذاكرة المتاحة، مع نسيج ASTC 8x8</li>
+    <li>دعم تجريبي لـ Snapdragon SGSR2 (يعمل بشكل مشابه لـ TAA)</li>
+  </ul>
+</section>
 
 <section class="release" id="v4.5">
 <h2>4.5 <time datetime="2026-12-29">29 ديسمبر 2026</time></h2>

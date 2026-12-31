@@ -60,6 +60,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&display=swap"></noscript>
 <link rel="stylesheet" href="../../en/assets/site.css">
+<script src="../../en/assets/snow.js" defer></script>
 </head>
 <body>
 <header>
@@ -85,6 +86,25 @@
 <main>
 <h1>Journal des modifications</h1>
 <!-- Each release body is one changelog.vX_Y variable; translate the whole block. -->
+
+<section class="release" id="v4.6">
+<h2>4.6 <time datetime="2026-12-31">31 décembre 2026</time></h2>
+  <ul>
+    <li>Corrigé : les sauvegardes automatiques étaient toujours lentes sur arm64</li>
+    <li>Corrigé : l'annulation d'un ordre pouvait laisser le menu des ordres ouvert</li>
+    <li>Corrigé : noms incorrects des ordres personnalisés, meilleure gestion des ordres dans Diplomacy</li>
+    <li>Corrigé : certaines échelles ne fonctionnaient pas sur mobile</li>
+    <li>Corrigé : les touches de navigation des ordres ne répondaient plus lorsque les mêmes boutons étaient réassignés à une autre tâche</li>
+    <li>Corrigé : cartes multijoueur en bataille personnalisée : les PNJ savent maintenant quoi faire</li>
+    <li>Corrigé : caméra spectateur en mode campagne</li>
+    <li>Corrigé : saccades audio sur les appareils d'entrée de gamme</li>
+    <li>Corrigé : 3 patchs qui ne s'appliquaient pas dans les versions précédentes après la retraduction</li>
+    <li>Descendre de cheval à la manette fonctionne désormais comme au tactile</li>
+    <li>Option pour agrandir la bataille sur les cartes de bataille personnalisée, dans le cadre du mod ; interactions avec les portes incluses</li>
+    <li>Modèles 3D et audio en streaming : le jeu peut tourner avec moins de 512 Mo de RAM disponible, avec des textures ASTC 8x8</li>
+    <li>Prise en charge expérimentale de Snapdragon SGSR2 (fonctionne comme TAA)</li>
+  </ul>
+</section>
 
 <section class="release" id="v4.5">
 <h2>4.5 <time datetime="2026-12-29">29 décembre 2026</time></h2>

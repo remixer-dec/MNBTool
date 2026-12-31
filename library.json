@@ -23,7 +23,7 @@
     "about": "2026"
   },
   "launcher": {
-    "version": "4.5",
+    "version": "4.6",
     "url": "https://t.me/rdreleases"
   },
   "builtIns": [],
@@ -531,6 +531,96 @@
       "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/mnbtool.water-1.1.2.zip",
       "sha256": "d0ccbf84c6741ff062fe33449d2cb4cfd0fd8b848d6c971d2de2413ef28037ad",
       "size": 18219
+    },
+    {
+      "id": "mbtool.festive-winter",
+      "minLauncherVersion": "4.3",
+      "name": "Festive Winter",
+      "author": "remixer-dec",
+      "category": "Graphics",
+      "version": "1.3.1",
+      "summary": "Snowy towns, villages and castles celebrate: garlands, lit windows, wreaths, a decorated fir, fireworks, Santa hats and reindeer. Needs OpenGL ES 3.",
+      "localizations": {
+        "es": {
+          "name": "Invierno festivo",
+          "summary": "Ciudades, aldeas y castillos nevados de fiesta: guirnaldas, ventanas iluminadas, coronas, un abeto decorado, fuegos artificiales, gorros de Papá Noel y renos. Necesita OpenGL ES 3."
+        },
+        "ru": {
+          "name": "Праздничная зима",
+          "summary": "Праздник в заснеженных городах, деревнях и замках: гирлянды, светящиеся окна, венки, наряженная ель, фейерверки, новогодние колпаки и олени. Требуется OpenGL ES 3."
+        },
+        "zh-rTW": {
+          "name": "節慶冬日",
+          "summary": "積雪的城鎮、村莊和城堡一同慶祝：燈飾、明亮的窗戶、花圈、裝飾樅樹、煙火、聖誕帽和馴鹿。需要 OpenGL ES 3。"
+        },
+        "zh-rCN": {
+          "name": "节日冬季",
+          "summary": "积雪的城镇、村庄和城堡一同庆祝：彩灯、明亮的窗户、花环、装饰冷杉、烟花、圣诞帽和驯鹿。需要 OpenGL ES 3。"
+        },
+        "ja": {
+          "name": "祝祭の冬",
+          "summary": "雪の町、村、城がお祝いムードに。電飾、明かりの灯る窓、リース、飾り付けたモミの木、花火、サンタ帽、トナカイ。OpenGL ES 3 が必要です。"
+        },
+        "tr": {
+          "name": "Şenlikli Kış",
+          "summary": "Karlı kasabalar, köyler ve kaleler kutlama yapıyor: ışık süsleri, aydınlık pencereler, çelenkler, süslü bir köknar, havai fişekler, Noel Baba şapkaları ve ren geyikleri. OpenGL ES 3 gerekir."
+        },
+        "de": {
+          "name": "Festlicher Winter",
+          "summary": "Verschneite Städte, Dörfer und Burgen feiern: Lichterketten, erleuchtete Fenster, Kränze, eine geschmückte Tanne, Feuerwerk, Weihnachtsmützen und Rentiere. Benötigt OpenGL ES 3."
+        },
+        "fr": {
+          "name": "Hiver festif",
+          "summary": "Villes, villages et châteaux enneigés en fête : guirlandes, fenêtres éclairées, couronnes, sapin décoré, feux d’artifice, bonnets de Père Noël et rennes. Nécessite OpenGL ES 3."
+        },
+        "cs": {
+          "name": "Sváteční zima",
+          "summary": "Zasněžená města, vesnice a hrady slaví: světelné řetězy, rozsvícená okna, věnce, ozdobená jedle, ohňostroje, vánoční čepice a sobi. Vyžaduje OpenGL ES 3."
+        },
+        "pt-rBR": {
+          "name": "Inverno Festivo",
+          "summary": "Cidades, vilas e castelos nevados em festa: cordões de luzes, janelas iluminadas, guirlandas, um pinheiro decorado, fogos de artifício, gorros de Papai Noel e renas. Precisa de OpenGL ES 3."
+        },
+        "id": {
+          "name": "Musim Dingin Meriah",
+          "summary": "Kota, desa, dan kastel bersalju merayakan: untaian lampu, jendela menyala, karangan bunga, pohon cemara berhias, kembang api, topi Sinterklas, dan rusa kutub. Memerlukan OpenGL ES 3."
+        },
+        "ko": {
+          "name": "축제의 겨울",
+          "summary": "눈 덮인 도시, 마을, 성이 축제를 엽니다. 조명 장식, 불 켜진 창문, 화환, 장식된 전나무, 불꽃놀이, 산타 모자, 순록. OpenGL ES 3이 필요합니다."
+        },
+        "pl": {
+          "name": "Świąteczna zima",
+          "summary": "Ośnieżone miasta, wioski i zamki świętują: girlandy, rozświetlone okna, wieńce, ozdobiona jodła, fajerwerki, czapki Mikołaja i renifery. Wymaga OpenGL ES 3."
+        },
+        "vi": {
+          "name": "Mùa đông lễ hội",
+          "summary": "Thành phố, làng mạc và lâu đài phủ tuyết đón lễ: dây đèn, cửa sổ sáng, vòng hoa, cây linh sam trang trí, pháo hoa, mũ ông già Noel và tuần lộc. Cần OpenGL ES 3."
+        },
+        "it": {
+          "name": "Inverno in festa",
+          "summary": "Città, villaggi e castelli innevati in festa: ghirlande di luci, finestre illuminate, corone, un abete decorato, fuochi d’artificio, cappelli di Babbo Natale e renne. Richiede OpenGL ES 3."
+        },
+        "bn": {
+          "name": "উৎসবের শীত",
+          "summary": "তুষারঢাকা শহর, গ্রাম ও দুর্গে উৎসব: আলোর মালা, আলোকিত জানালা, পুষ্পচক্র, সাজানো ফার গাছ, আতশবাজি, সান্তা টুপি ও বল্গা হরিণ। OpenGL ES 3 প্রয়োজন।"
+        },
+        "hi": {
+          "name": "उत्सव की सर्दी",
+          "summary": "बर्फ़ीले नगर, गाँव और किले जश्न में: रोशनी की लड़ियाँ, जगमग खिड़कियाँ, पुष्पमालाएँ, सजा हुआ फ़र वृक्ष, आतिशबाज़ी, सांता टोपियाँ और रेनडियर। OpenGL ES 3 आवश्यक है।"
+        },
+        "th": {
+          "name": "ฤดูหนาวแห่งเทศกาล",
+          "summary": "เมือง หมู่บ้าน และปราสาทในหิมะร่วมฉลอง: ไฟประดับ หน้าต่างสว่าง พวงหรีด ต้นเฟอร์ตกแต่ง ดอกไม้ไฟ หมวกซานตา และกวางเรนเดียร์ ต้องใช้ OpenGL ES 3"
+        },
+        "el": {
+          "name": "Γιορτινός χειμώνας",
+          "summary": "Χιονισμένες πόλεις, χωριά και κάστρα γιορτάζουν: γιρλάντες, φωτισμένα παράθυρα, στεφάνια, στολισμένο έλατο, πυροτεχνήματα, σκούφοι Άγιου Βασίλη και τάρανδοι. Απαιτεί OpenGL ES 3."
+        }
+      },
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/mnbtool.festive-winter-1.3.1.zip",
+      "sha256": "cce99130e9961c780a2511956b7e05cb71367d09be4d24346c525356d1a70217",
+      "size": 537067
     }
   ],
   "resourcePacks": [],

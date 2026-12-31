@@ -6,11 +6,11 @@ Every hook a mod shipped in the APK registers with the launcher is listed here.
 FUNC and PATCH addresses are offsets into libMBExpMobile.so for the supported
 game build. IMPORT hooks name an exported library symbol instead of an address.
 
-58 mods (50 built-in, 8 bundled): 473 function hooks, 105 byte patches, 83 import hooks.
+60 mods (51 built-in, 9 bundled): 499 function hooks, 106 byte patches, 83 import hooks.
 
-Built-in mods (50)
+Built-in mods (51)
 
-builtin.third-party-module-support - Third-party Module Support (1.0.4)
+builtin.third-party-module-support - Third-party Module Support (1.0.5)
   FUNC   0x001f42e4  resource-stream
   FUNC   0x001fd5c0  module-resources-loaded
   FUNC   0x001eb400  technique-lookup
@@ -28,7 +28,7 @@ builtin.third-party-module-support - Third-party Module Support (1.0.4)
   PATCH  0x00251de0  font-shared-language-path (24 bytes)
   PATCH  0x00251e54  font-shared-default-path (24 bytes)
 
-builtin.resource-overrides - Resource Overrides (1.0.1)
+builtin.resource-overrides - Resource Overrides (1.0.2)
   FUNC   0x000ca9dc  scene-file-crc
   PATCH  0x0034e5f0  retire-legacy-fopen-retry (28 bytes)
   IMPORT libc.so:fopen  resource-fopen
@@ -53,7 +53,7 @@ builtin.rtl-text - Right-to-Left Text (1.0.0)
 builtin.failed-file-diagnostics - Failed File Diagnostics (1.0.0)
   IMPORT libc.so:fopen  failed-fopen
 
-builtin.fast-loading - Fast Loading (1.0.3)
+builtin.fast-loading - Fast Loading (1.0.4)
   FUNC   0x00318278  starting-window-load
   FUNC   0x00309db8  loading-window-load
   FUNC   0x0021c4a8  startup-display-ready
@@ -82,7 +82,7 @@ builtin.performance-fixes - Performance Fixes (1.0.31)
   FUNC   0x001ae708  script-op
   FUNC   0x001ad754  script-vm
 
-builtin.engine-recompile - Optimized Engine Remake (1.24.1)
+builtin.engine-recompile - Optimized Engine Remake (1.26.9)
   FUNC   0x00209954  channels
   FUNC   0x002096cc  tick
   FUNC   0x0020a438  deform
@@ -130,6 +130,7 @@ builtin.engine-recompile - Optimized Engine Remake (1.24.1)
   FUNC   0x001d5bd4  shortest
   FUNC   0x001e7f14  turbulance
   FUNC   0x001e83ec  recursive-turbulance
+  FUNC   0x0010e2e8  shadow-dir
   FUNC   0x001d5570  cc
   FUNC   0x001d5314  cs
   FUNC   0x001d49ac  qs
@@ -157,11 +158,16 @@ builtin.engine-recompile - Optimized Engine Remake (1.24.1)
   FUNC   0x00094e94  channel-progress
   FUNC   0x0005ea50  compute-path
   FUNC   0x001e6fa8  particle-tick
+  FUNC   0x001e5cc4  particle-render
   FUNC   0x0020539c  shadow-mesh
+  FUNC   0x001d833c  sun-frame
   FUNC   0x000a08fc  spray-color-mesh
   FUNC   0x000fa740  attack-collision
   FUNC   0x00091f60  agent-dynamics-collision
+  FUNC   0x00090dd8  agent-dynamics
+  FUNC   0x00093884  agent-dynamics-finish
   FUNC   0x0006e6f0  capsule-frame
+  FUNC   0x0006fed0  body-capsule
   FUNC   0x0006e0a4  agent-limbs
   FUNC   0x001f1d84  sort-inplace
   FUNC   0x001f1eb0  sort-adaptive
@@ -174,7 +180,7 @@ builtin.engine-recompile - Optimized Engine Remake (1.24.1)
   IMPORT libGLESv2.so:glTexParameterf  sampler-parameterf
   IMPORT libGLESv2.so:glDeleteTextures  sampler-delete
 
-builtin.alternative-audio - Alternative Audio (1.2.11)
+builtin.alternative-audio - Alternative Audio (1.2.13)
   FUNC   0x00016fd4  fmod-system-create
   FUNC   0x000a4690  fmod-set-output
   FUNC   0x000a44c8  fmod-set-hardware-channels
@@ -220,11 +226,11 @@ builtin.alternative-audio - Alternative Audio (1.2.11)
   FUNC   0x000cd7a0  footstep-water
   FUNC   0x00094e94  horse-water-markers
 
-builtin.performance-cores - Performance Cores (1.0.0)
+builtin.performance-cores - Performance Cores (1.0.1)
   FUNC   0x000cbb80  frame-thread
   FUNC   0x0025aa94  render-thread
 
-builtin.texture-formats - Texture Formats (1.0.0)
+builtin.texture-formats - Texture Formats (1.0.3)
   FUNC   0x001dc0fc  texture-upload
   FUNC   0x002122e0  texture-init
   IMPORT libGLESv2.so:glDeleteTextures  texture-delete-tracking
@@ -287,19 +293,22 @@ builtin.texture-streaming - Texture Streaming (Experimental) (1.0.0)
   IMPORT libEGL.so:eglSwapBuffers  streaming-frame-end
   IMPORT libEGL.so:eglDestroyContext  streaming-destroy-context
 
-builtin.controls - Essential Controls (1.0.7)
+builtin.controls - Essential Controls (1.0.15)
   FUNC   0x002549d0  input-events
   FUNC   0x0025f15c  input-frame
   FUNC   0x002e7d88  map-date-label
   FUNC   0x002d69a0  siege-tactical-camera
   FUNC   0x002b4598  siege-camera-frame
+  FUNC   0x002e38d8  spectator-camera
+  FUNC   0x001ad754  script-keys
+  FUNC   0x002d3970  orders-group-page
   PATCH  0x0006bfc0  player-attack-direction (4 bytes)
 
 builtin.controls.keyboard-mouse - Keyboard & Mouse (1.0.1)
   FUNC   0x00127690  gamepad-controller
   IMPORT libandroid.so:AInputEvent_getSource  mouse-as-touch
 
-builtin.controls.gamepad - Gamepad Mapping (1.0.3)
+builtin.controls.gamepad - Gamepad Mapping (1.0.6)
   FUNC   0x00127690  gamepad-controller
 
 builtin.virtual-keyboard - Virtual Keyboard (1.0.3)
@@ -308,33 +317,32 @@ builtin.virtual-keyboard - Virtual Keyboard (1.0.3)
   FUNC   0x00258880  application-frame-move
   FUNC   0x002ba560  character-name-before-refresh
 
-builtin.controls.touch - Touch Controls (1.0.13)
+builtin.controls.touch - Touch Controls (1.0.17)
   FUNC   0x0021a994  scene-change
   FUNC   0x002fad9c  trade-session
   FUNC   0x002ff8b8  trade-actions
   FUNC   0x0032ac88  fast-travel-speed
   FUNC   0x002caed8  character-view-turn
   FUNC   0x00275504  presentation-scroll
-  FUNC   0x001ad754  script-order-key
   IMPORT libandroid.so:AMotionEvent_getPointerId  touch-pointer-id
 
-builtin.controls.touch.ui-fixes - Touch UI Fixes (1.0.5)
+builtin.controls.touch.ui-fixes - Touch UI Fixes (1.0.6)
   FUNC   0x00301860  inventory-drop
   FUNC   0x00275504  presentation-scroll
   FUNC   0x002156c0  touch-assist
   FUNC   0x0013cecc  server-table-scroll
   FUNC   0x00127690  gamepad-controller
 
-builtin.controls.touch.dialogs - Touch Dialogs (1.0.3)
+builtin.controls.touch.dialogs - Touch Dialogs (1.0.4)
   FUNC   0x002b1940  conversation-check
   FUNC   0x002b2a90  conversation-refresh
   FUNC   0x00127690  gamepad-controller
 
-builtin.controls.touch.map - Touch Map (1.0.3)
+builtin.controls.touch.map - Touch Map (1.0.4)
   FUNC   0x00325d90  map-arrow
   IMPORT libandroid.so:AMotionEvent_getPointerCount  two-finger-map
 
-builtin.controls.touch.combat - Touch Combat (1.0.3)
+builtin.controls.touch.combat - Touch Combat (1.0.4)
   FUNC   0x00077158  walk-speed
   FUNC   0x002c3f78  spectator-input
   FUNC   0x002caed8  attack-direction
@@ -352,10 +360,11 @@ builtin.shadow-restore - Shadow Restore (1.0.2)
   PATCH  0x002c0528  random-video-refresh (4 bytes)
   IMPORT libGLESv2.so:glTexImage2D  stock-render-target
 
-builtin.character-shadows - Smooth Character Shadows (1.1.0)
+builtin.character-shadows - Smooth Character Shadows (1.1.4)
   FUNC   0x001e3014  shader-source-load
   FUNC   0x0020489c  character-shadow-render
   FUNC   0x00201e3c  character-shadow-distance
+  FUNC   0x001d833c  character-shadow-place
 
 builtin.es3-context - OpenGL ES 3 (1.0.0)
   IMPORT libEGL.so:eglCreateContext  es3-context
@@ -377,8 +386,9 @@ builtin.shadow-depth-texture - Depth Texture Shadows (Experimental) (1.0.1)
   IMPORT libGLESv2.so:glUseProgram  depth-shadows-program
   IMPORT libGLESv2.so:glLinkProgram  depth-shadows-link
 
-builtin.frame-clear-fix - Frame Clear Fix (1.0.4)
+builtin.frame-clear-fix - Frame Clear Fix (1.0.8)
   FUNC   0x001ed53c  frame-fill-buffers
+  FUNC   0x001edc24  frame-context-clear
   FUNC   0x001ec694  frame-render-all
   FUNC   0x0012e458  frame-scene-set
   FUNC   0x0012e258  frame-scene-push
@@ -419,7 +429,7 @@ builtin.shader-compatibility - Shader Compatibility (1.0.1)
   IMPORT libGLESv2.so:glShaderSource  shader-source
   IMPORT libc.so:fopen  alpha-test-files
 
-builtin.tree-lod-dither - Smooth Tree LOD (1.1.3)
+builtin.tree-lod-dither - Smooth Tree LOD (1.1.13)
   FUNC   0x001e3014  shader-source-load
   FUNC   0x001d899c  entity-render
   FUNC   0x001dea88  meta-mesh-render
@@ -438,11 +448,12 @@ builtin.memory-fixes - Memory Fixes (1.1.1)
   IMPORT libGLESv2.so:glDeleteBuffers  deferred-delete-buffers
   IMPORT libEGL.so:eglDestroyContext  deferred-destroy-context
 
-builtin.flaw-audit-fixes - Flaw Audit Fixes (1.0.17)
+builtin.flaw-audit-fixes - Flaw Audit Fixes (1.0.24)
   FUNC   0x000caf90  render-wait
   FUNC   0x000cb688  game-start
   FUNC   0x000b32fc  config-open
   FUNC   0x002430e4  config-write
+  FUNC   0x00259078  game-end
   FUNC   0x002a99e4  options-save
   FUNC   0x001f4d50  texture-fallback
   FUNC   0x001f6988  shader-fallback
@@ -450,6 +461,7 @@ builtin.flaw-audit-fixes - Flaw Audit Fixes (1.0.17)
   FUNC   0x0006d310  silent-item-sounds
   FUNC   0x00303cc8  missing-item-mesh
   FUNC   0x002134a4  warning-line-log
+  FUNC   0x002131cc  fatal-error-log
   FUNC   0x000cd948  item-kind-range
   FUNC   0x000acf50  meta-mesh-null-copy
   FUNC   0x00104e4c  face-hair-null-deform
@@ -458,6 +470,7 @@ builtin.flaw-audit-fixes - Flaw Audit Fixes (1.0.17)
   FUNC   0x0011e954  overlay-null-mesh
   FUNC   0x00199a24  item-overlay-color
   FUNC   0x00199c68  item-overlay-alpha
+  FUNC   0x0019a28c  item-overlay-size
   FUNC   0x001b78e0  item-overlay-tick
   FUNC   0x001337e4  item-overlay-touch
   FUNC   0x001f6840  hair-material-fallback
@@ -477,6 +490,9 @@ builtin.flaw-audit-fixes - Flaw Audit Fixes (1.0.17)
   FUNC   0x002d69a0  collision-camera-list
   FUNC   0x002dd700  collision-focus-list
   FUNC   0x00325d90  collision-map-mouse-list
+  FUNC   0x00090dd8  steep-ladder-step
+  FUNC   0x001d56c4  steep-ladder-contact
+  FUNC   0x002dcb78  door-health-bar
   FUNC   0x001f3fe0  resource-reset
   FUNC   0x0033974c  input-events
   FUNC   0x0025861c  frame-move
@@ -534,6 +550,7 @@ builtin.flaw-audit-fixes - Flaw Audit Fixes (1.0.17)
   PATCH  0x00338e1c  activity-stop-notice (4 bytes)
   PATCH  0x003392cc  input-queue-created-notice (4 bytes)
   PATCH  0x003398cc  window-created-notice (4 bytes)
+  PATCH  0x000ca8d8  statement-operand-bound (48 bytes)
   IMPORT libGLESv2.so:glShaderSource  effect-shader-source
   IMPORT libGLESv2.so:glAttachShader  effect-attach-shader
   IMPORT libGLESv2.so:glGetProgramiv  effect-program-status
@@ -542,7 +559,7 @@ builtin.flaw-audit-fixes - Flaw Audit Fixes (1.0.17)
   IMPORT libc.so:exit  game-exit
   IMPORT libandroid.so:ALooper_pollAll  input-poll
 
-builtin.saves - Saves (1.0.1)
+builtin.saves - Saves (1.0.2)
   FUNC   0x0025861c  frame-lock
   FUNC   0x00260014  save-game
   FUNC   0x00309db8  save-load-check
@@ -645,7 +662,7 @@ builtin.engine-parity - PC Engine Parity (1.0.11)
   PATCH  0x0028f920  character-file-path (4 bytes)
   PATCH  0x003ae05c  character-face-key-format (12 bytes)
 
-builtin.script-operations - PC Script Operations (1.0.9)
+builtin.script-operations - PC Script Operations (1.0.13)
   FUNC   0x001555e0  statement-route
   FUNC   0x00097dec  hit-trigger-parameters
   FUNC   0x001ad2a8  loop-condition
@@ -657,9 +674,11 @@ builtin.script-operations - PC Script Operations (1.0.9)
   FUNC   0x0011f068  item-fit-translate
   FUNC   0x00085124  item-fit-scale
 
-builtin.quick-battle-mp-maps - Multiplayer Maps in Quick Battle (1.2.2)
+builtin.quick-battle-mp-maps - Multiplayer Maps in Quick Battle (1.4.9)
   FUNC   0x000d6e20  spawn-scene-setup
   FUNC   0x000e4b50  spawn-entries
+  FUNC   0x000d59ac  scene-atmosphere
+  FUNC   0x0019b038  army-size-slider
 
 builtin.crouching - Crouching (1.0.3)
   FUNC   0x002486b8  module-ini
@@ -712,6 +731,12 @@ builtin.renderdoc-capture - RenderDoc Frame Capture (1.0.0)
   FUNC   0x001edc24  capture-world-context
   IMPORT libEGL.so:eglSwapBuffers  capture-frame-end
 
+builtin.lazy-models - Lazy 3D Models (1.1.2)
+  FUNC   0x001dd1c8  model-origins
+  FUNC   0x001ddb48  model-destroy
+  FUNC   0x0025861c  model-frame
+  FUNC   0x000d6e20  model-scene
+
 builtin.dsp-acceleration - DSP/NPU Acceleration (1.4.0)
   FUNC   0x000a2378  agent-dead
   FUNC   0x000970e8  agent-deleted
@@ -740,12 +765,12 @@ builtin.vr - VR (1.3.4)
   IMPORT libEGL.so:eglDestroyContext  vr-destroy-context
   IMPORT libEGL.so:eglTerminate  vr-terminate
 
-Bundled mods (8)
+Bundled mods (9)
 
 mbtool.color-config - Color Configuration (1.0.1)
   (no hooks)
 
-mbtool.debug-overlay - Debug Overlay (1.0.24)
+mbtool.debug-overlay - Debug Overlay (1.0.25)
   FUNC   0x001ef870  record-draw
   IMPORT libEGL.so:eglSwapBuffers  frame
   IMPORT libGLESv2.so:glDrawElements  draw-elements
@@ -774,7 +799,13 @@ mbtool.screen-hdr - Screen HDR (Experimental) (1.0.2)
   IMPORT libEGL.so:eglCreateWindowSurface  window-surface
   IMPORT libEGL.so:eglSwapBuffers  present
 
-mbtool.taa - Temporal AA (1.0.17)
+mbtool.sgsr2 - Snapdragon GSR 2 (1.0.0)
+  FUNC   0x001edc24  scene-target
+  FUNC   0x001ef404  jitter
+  FUNC   0x001ef870  reactive
+  FUNC   0x001edfec  resolve
+
+mbtool.taa - Temporal AA (1.1.0)
   FUNC   0x001edc24  scene-target
   FUNC   0x001ef404  jitter
   FUNC   0x001ef870  reactive

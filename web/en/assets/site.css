@@ -12,6 +12,9 @@ body {
 a { color: var(--gold-light); }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 3px; }
 p { text-wrap: pretty; }
+/* Winter snow (snow.js): above the page background, below all content. */
+.snow { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
+@media print { .snow { display: none; } }
 
 header { border-bottom: 1px solid var(--line); background: linear-gradient(#2d2922, #201d18); box-shadow: 0 5px 20px #090705b3; }
 .bar, main, footer { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }

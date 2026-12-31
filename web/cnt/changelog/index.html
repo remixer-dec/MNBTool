@@ -60,6 +60,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&display=swap"></noscript>
 <link rel="stylesheet" href="../../en/assets/site.css">
+<script src="../../en/assets/snow.js" defer></script>
 </head>
 <body>
 <header>
@@ -85,6 +86,25 @@
 <main>
 <h1>更新日誌</h1>
 <!-- Each release body is one changelog.vX_Y variable; translate the whole block. -->
+
+<section class="release" id="v4.6">
+<h2>4.6 <time datetime="2026-12-31">2026年12月31日</time></h2>
+  <ul>
+    <li>修復：arm64 上自動存檔仍然很慢</li>
+    <li>修復：取消命令可能導致命令選單保持開啟</li>
+    <li>修復：自訂命令名稱錯誤，改善 Diplomacy 中的命令處理</li>
+    <li>修復：部分梯子在手機上無法使用</li>
+    <li>修復：當相同按鍵被重新指派給其他任務時，命令導覽鍵無反應</li>
+    <li>修復：自訂戰鬥中的多人地圖：NPC 現在知道該做什麼</li>
+    <li>修復：戰役模式中的觀戰鏡頭</li>
+    <li>修復：低階裝置上的音訊卡頓</li>
+    <li>修復：先前版本在重新翻譯後無法套用的 3 個修補檔</li>
+    <li>手把下馬現在與觸控操作一致</li>
+    <li>作為模組一部分，可為自訂戰鬥地圖增大戰鬥規模的選項，並包括與門的互動</li>
+    <li>3D 模型與音訊串流載入：可在可用記憶體低於 512MB 時執行，並支援 ASTC 8x8 材質</li>
+    <li>Snapdragon SGSR2 實驗性支援（運作方式與 TAA 類似）</li>
+  </ul>
+</section>
 
 <section class="release" id="v4.5">
 <h2>4.5 <time datetime="2026-12-29">2026年12月29日</time></h2>
