@@ -534,11 +534,12 @@
     },
     {
       "id": "mbtool.festive-winter",
+      "verified": true,
       "minLauncherVersion": "4.3",
       "name": "Festive Winter",
       "author": "remixer-dec",
       "category": "Graphics",
-      "version": "1.3.2",
+      "version": "1.3.6",
       "summary": "Snowy towns, villages and castles celebrate: garlands, lit windows, wreaths, a decorated fir, fireworks, Santa hats and reindeer. Needs OpenGL ES 3.",
       "localizations": {
         "es": {
@@ -618,9 +619,9 @@
           "summary": "Χιονισμένες πόλεις, χωριά και κάστρα γιορτάζουν: γιρλάντες, φωτισμένα παράθυρα, στεφάνια, στολισμένο έλατο, πυροτεχνήματα, σκούφοι Άγιου Βασίλη και τάρανδοι. Απαιτεί OpenGL ES 3."
         }
       },
-      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/mnbtool.festive-winter-1.3.2.zip",
-      "sha256": "158a0a079956e3cafff8d9d5a7bfce878cab8400c96d95747fff96c876e1d11b",
-      "size": 537816
+      "url": "https://github.com/remixer-dec/MNBTool/releases/download/asset-release/mnbtool.festive-winter-1.3.6.zip",
+      "sha256": "768307f38afb1540e541bde0e3112908e984357802606002f37e8e3f5e066403",
+      "size": 581687
     }
   ],
   "resourcePacks": [],
